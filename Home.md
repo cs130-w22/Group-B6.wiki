@@ -74,5 +74,7 @@ Lastly, click on the last button on the navigation panel to the left of the scre
 ![Screen Shot 2022-03-06 at 3 52 53 PM](https://user-images.githubusercontent.com/46799106/156947776-d7ff1e4d-fbd6-479a-8be7-4e13e68d8f44.png)
 
 </br>
-</br>
-**Final words:** you can also change your selected address by entering a new address into the search bar at any time. If such address is valid, the selected address field will be updated for all nested part of the home page. If the **Address Information: ** is followed with no address, it means you haven't select an address yet.
+You can also change your selected address by entering a new address into the search bar at any time. If such address is valid, the selected address field will be updated for all nested part of the home page. If the **Address Information: ** is followed with no address, it means you haven't select an address yet.
+
+## Contact
+Please contact **nobody** if you see an error in our project.
