@@ -76,5 +76,9 @@ Lastly, click on the last button on the navigation panel to the left of the scre
 </br>
 You can also change your selected address by entering a new address into the search bar at any time. If such address is valid, the selected address field will be updated for all nested part of the home page. If the **Address Information: ** is followed with no address, it means you haven't select an address yet.
 
+If you want to filter or sort our data grip, you can also do it easily:
+![Screen Shot 2022-03-06 at 4 01 41 PM](https://user-images.githubusercontent.com/46799106/156948125-c9c93194-afe3-4317-b101-10972365db1b.png)
+
+
 ## Contact
 Please contact **nobody** if you see an error in our project.
