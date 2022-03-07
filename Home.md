@@ -22,7 +22,14 @@ npm start
 For backend, please make sure you have `Anaconda` installed, it helps us install some dependencies needed.
 
 ```
+cd backend
+nohup python3 -u flask_api.py &
+```
+
+```
+cd user_info
 export FLASK_APP=user_info_flask
+flask init-db
 flask run --host 0.0.0.0
 ```
 
