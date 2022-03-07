@@ -26,6 +26,12 @@ export FLASK_APP=user_info_flask
 flask run --host 0.0.0.0
 ```
 
+Alternatively, you can install the dependency by manually install the pip dependencies:
+```
+pip install -r requrements.txt
+```
+
+
 For database, we are using embedded database **SQLite**, you need to run some scripts to start your local server.
 
 ```
